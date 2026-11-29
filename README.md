@@ -34,27 +34,22 @@ Fisheries catch data for 1950-2018, from files that follow Sea Around Us naming 
 | high_seas | 26,720 | 17.33 |
 | eez | 27,049 | 3.40 |
 
-![Validation](screenshots/05_validation.png)
 
 ## Curated layer
 
 `area_catch` combines the EEZ and high seas tables on their shared columns and is written as Parquet. The global table is kept separate to avoid likely double counting.
 
-![CTAS](screenshots/06_create_area_catch.png)
 
 ## Findings
 
 **Unreported catch.** The unreported share of global catch was 38.47% in 1950 and 33.99% in 1971.
 
-![Unreported by year](screenshots/07_unreported_by_year.png)
 
 **Top fishing entities, 2018.** China (14.34 million tonnes), Russian Federation (8.25) and Peru (7.83).
 
-![Top entities](screenshots/08_top_entities_2018.png)
 
 **Area and sector.** Subsistence fishing is the largest sector in the Fiji EEZ data (about 2.29 million tonnes, 1950-2018). The high seas data is entirely industrial (about 17.33 million tonnes).
 
-![Area by sector](screenshots/09_area_by_sector.png)
 
 ## Challenge
 
