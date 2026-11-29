@@ -50,7 +50,6 @@ Fisheries catch data for 1950-2018, from files that follow Sea Around Us naming 
 
 **Area and sector.** Subsistence fishing is the largest sector in the Fiji EEZ data (about 2.29 million tonnes, 1950-2018). The high seas data is entirely industrial (about 17.33 million tonnes).
 
-
 ## Challenge
 
 Creating a Glue crawler failed with an "Account is denied access" error. I defined the external tables with Athena DDL instead, which stores them in the Glue Data Catalog.
