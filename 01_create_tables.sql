@@ -1,4 +1,3 @@
--- Replace your-bucket. Run one statement at a time.
 CREATE DATABASE IF NOT EXISTS fisheries_db;
 
 CREATE EXTERNAL TABLE fisheries_db.global_catch (
